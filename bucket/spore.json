@@ -1,12 +1,12 @@
 {
-    "version": "0.7.33",
+    "version": "0.7.35",
     "description": "Distributed AI inference node for the Spore network",
     "homepage": "https://sporeintel.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://api.sporeintel.com/api/releases/0.7.33/windows/x86_64/spore_0_7_0dovkb5wxi.3-windows-x86_64.zip",
-            "hash": "221c54f1b296cb6026fe39b8d84abab1f3d449c08c42ae0bf3efd862050d351c"
+            "url": "https://api.sporeintel.com/api/releases/0.7.35/windows/x86_64/spore_0_7_ed2a3ppiqw.5-windows-x86_64.zip",
+            "hash": "4ee164d186b52f4bf22b872f5e7e6f9ae85c8089bf9472a6583dd19cd2cc7296"
         }
     },
     "bin": "spore.exe",
